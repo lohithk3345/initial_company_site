@@ -1,19 +1,9 @@
 {
     "$schema": "node_modules/wrangler/config-schema.json",
     "name": "initial-company-site",
-    "main": ".open-next/worker.js",
     "compatibility_date": "2026-12-08",
-    "compatibility_flags": [
-        "nodejs_compat"
-    ],
     "assets": {
-        "directory": ".open-next/assets",
-        "binding": "ASSETS"
-    },
-    "services": [
-        {
-            "binding": "WORKER_SELF_REFERENCE",
-            "service": "initial-company-site"
-        }
-    ]
+        "directory": "./out",
+        "not_found_handling": "404-page"
+    }
 }
